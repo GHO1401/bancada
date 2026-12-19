@@ -272,7 +272,7 @@ svg {
 .panel-tools { display: flex; margin-left: auto; }
 
 .editor-host { position: relative; flex: 1; min-height: 0; overflow-y: auto; }
-.editor-host > .cm-editor { position: absolute; inset: 0; }
+.editor-host > .cm-editor { position: absolute; inset: 0; overflow-y: auto; }
 /* A linha ativa já mostra o foco; o contorno em volta do código só atrapalha. */
 .cm-content:focus-visible { outline: none; }
 .loading { padding: 14px; color: var(--muted); }
@@ -562,7 +562,7 @@ body[data-mode="mobile"] .mobile-tabs {
   background: var(--panel);
   border-top: 1px solid var(--border);
   padding-bottom: env(safe-area-inset-bottom);
-  z-index: 10;
+  z-index: 100;
 }
 .mobile-tabs button { height: 46px; background: none; border: 0; border-top: 2px solid transparent; color: var(--muted); font-weight: 500; }
 .mobile-tabs button[aria-current="page"] { color: var(--text); border-top-color: var(--blue); }
